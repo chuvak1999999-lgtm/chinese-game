@@ -338,5 +338,16 @@ hint()}requestAnimationFrame(frame)}
 while(stock.length<50)stock.push(2)
 const initialState=JSON.stringify(gameState())
 const hasGame=restore()
+
 ui();intro();frame(0)
-</script></html>
+</script>
+
+<script src="https://unpkg.com/@vkontakte/vk-bridge/dist/browser.min.js"></script>
+<script>
+    vkBridge.send('VKWebAppInit')
+        .then(data => console.log(data))
+        .catch(error => console.error(error));
+</script>
+
+</html>
+
